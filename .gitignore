@@ -1,0 +1,14 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+
+# Keep downloaded datasets and generated artifacts out of version control
+data/
+outputs/
+*.csv
+*.parquet
